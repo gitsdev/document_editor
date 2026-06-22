@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Enhanced Life Estate Deed</title>
+    <style>
+        @page {
+            margin: 90px 60px 60px 60px;
+        }
+        body {
+            font-family: Times, serif;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+        .center { text-align: center; }
+        .mt-20 { margin-top: 20px; }
+        .mt-40 { margin-top: 40px; }
+        .small { font-size: 12px; }
+        table { width: 100%; }
+        .page-break { page-break-before: always; }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <div class="small">
+        <strong>THIS INSTRUMENT PREPARED BY AND RETURN TO:</strong><br>
+        {attorney_company}<br>
+        {Attorney Name}<br>
+        {attorney_address} , {attorney_state}<br><br>
+        <!-- {attorney_city}, {attorney_state} {attorney_zip}<br> -->
+
+        <strong>Parcel ID:</strong> {Parcel Number}
+    </div>
+
+    <div class="center mt-20 small">
+        ---------------------------------------------<br>
+        SPACE ABOVE THIS LINE FOR RECORDING DATA<br>
+        ---------------------------------------------
+    </div>
+
+    <h2 class="center mt-20"><u>QUIT CLAIM DEED</u></h2>
+
+    <!-- BODY -->
+    <p class="mt-20">
+        THIS INDENTURE, made this _________ (date), between 
+        <strong>{Grantors}</strong> ("Grantor"), a {Grantor Marital Status} person, 
+        whose post office address is {Address of Grantor}, for a life estate, 
+        without liability for waste, and with full power to sell, convey, mortgage, 
+        lease, or otherwise manage the property, with or without joinder of the 
+        remainderman, and to retain all proceeds, and on the death of the last life 
+        tenant, the remainder, if any, to my {Relationship to Grantor}, 
+        <strong>{Grantee}</strong> ("Grantee"), a {Grantee Marital Status} person, whose post office address of Grantee is {Address of Grantee}:
+        
+    </p>
+
+    <p class="small">
+       (Wherever used herein the terms "grantor" and "grantee" include all the parties to the instrument and the heirs, legal representatives and assigns of individuals, and the successors and assigns of corporations)
+    </p>
+
+    <p class="mt-20">
+        <strong>WITNESSETH</strong>, that Grantor, for and in consideration of the sum of Ten Dollars ($10.00) and other valuable consideration paid by Grantee, the receipt whereof is hereby acknowledged, has remised, released, and quitclaimed, and by these presents does remise, release, and quitclaim unto Grantee, its successors and assigns forever, all the estate, right, title, lien, equity, interest, claim, and demand that Grantor has in and to the following described parcel of land located in {County} County, Florida:
+    </p>
+
+    <p class="mt-20">
+        <strong>LEGAL DESCRIPTION:</strong><br>
+        {Legal Description} ("Property").
+    </p>
+
+    <p class="mt-20">
+        <strong>TO HAVE AND TO HOLD</strong>, together with all and singular appurtenances thereunto belonging or in anywise appertaining, and all the estate, right, title, lien, interest, and claim whatsoever of Grantor, either in law or equity, to the proper use, benefit, and behalf of Grantee, and Grantee's successors and assigns, forever.
+    </p>
+
+    <p class="mt-20">
+        This document has been prepared without the benefit of a title search.
+    </p>
+
+    <p class="mt-20">
+        IN WITNESS WHEREOF, Grantor has executed this deed on the day and year first above stated. Signed, sealed, and delivered in the presence of:
+    </p>
+
+    <!-- SIGNATURE -->
+    <div class="mt-40">
+        ___________________________<br>
+        {Grantor}<br>
+        {Address of Grantor}
+    </div>
+
+    <!-- WITNESSES -->
+    <div class="mt-40">
+        <table>
+            <tr>
+                <td>
+                    ___________________________<br>
+                    Witness #1 Signature
+                </td>
+                <td>
+                    ___________________________<br>
+                    Witness #2 Signature
+                </td>
+            </tr>
+            <tr>
+                <td class="mt-20">
+                    ___________________________<br>
+                    Witness #1 Printed Name
+                </td>
+                <td class="mt-20">
+                    ___________________________<br>
+                    Witness #2 Printed Name
+                </td>
+            </tr>
+            <tr>
+                <td class="mt-20">
+                    ___________________________<br>
+                    Witness #1 Address
+                </td>
+                <td class="mt-20">
+                    ___________________________<br>
+                    Witness #2 Address
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- PAGE BREAK -->
+    <!-- <div class="page-break"></div> -->
+
+    <!-- NOTARY -->
+    <div class="mt-20">
+        <p><strong>STATE OF Florida</strong></p>
+        <p><strong>COUNTY OF {County}</strong></p>
+
+        <p>
+            THE FOREGOING INSTRUMENT was acknowledged before me by means of 
+             physical presence or  online notarization, this ____ day of 
+            {Month}, {Year}, by {Grantor}, who 
+             is personally known to me or  produced __________________ as identification, 
+            {Grantor 2 Note}
+            <!-- and by {Grantor 2}, who 
+            ☐ is personally known to me or ☐ produced __________________ as identification. -->
+        </p>
+
+        <div class="mt-40">
+            <table>
+                <tr>
+                    <td>
+                        ___________________________<br>
+                        Notary Public
+                    </td>
+                    <td>
+                        ___________________________<br>
+                        Printed Notary Name
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Financial Affidavit of Petitioner</title>
+    <style>
+         @page {
+            margin: 90px 60px 60px 60px;
+        }
+        body {
+            font-family: Times, serif;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+        .center { text-align: center; }
+        .right { text-align: right; }
+        .mt-20 { margin-top: 20px; }
+        .mt-40 { margin-top: 40px; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #000;
+            padding: 6px;
+        }
+        .no-border td {
+            border: none;
+        }
+        .page-break {
+            page-break-before: always;
+        }
+    </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="center">
+    <strong>
+        IN THE CIRCUIT COURT OF THE {Judicial Circuit Number} JUDICIAL CIRCUIT<br>
+        IN AND FOR {County} COUNTY, FLORIDA
+    </strong>
+</div>
+
+<div class="mt-20">
+    <table class="no-border">
+        <tr>
+            <td>
+                {Community Spouse Name},<br>
+                Petitioner/{Petitioner_Relationship}
+            </td>
+            <td class="right">
+                CASE NUMBER: ___________<br>
+                SECTION: ___________
+            </td>
+        </tr>
+    </table>
+
+    <p>v.</p>
+
+    <p>
+        {Applicant Name},<br>
+        Respondent/{Respondent_Relationship}
+    </p>
+
+    <p>____________________________/</p>
+</div>
+
+<h3 class="center mt-40"><u>FINANCIAL AFFIDAVIT OF {Community Spouse Name}</u></h3>
+
+<p class="mt-20">
+    I, {Community Spouse Name}, hereby state under oath that the following is true:
+</p>
+
+<ol>
+    <li>{Applicant Name} and I have been married for ___ years and reside at {Applicant Address}.</li>
+    <li>Husband's monthly income: ${TotalApplicantIncome} (Exhibit A).</li>
+    <li>Wife's monthly income: ${TotalSpouseIncome} (Exhibit B).</li>
+    <li>Monthly household expenses: ${TotalMonthlyExpenses} (Exhibit C).</li>
+    <li>Wife's separate assets: ${TotalSpouseAssets} (Exhibit D).</li>
+    <li>Husband's separate assets: ${TotalApplicantAssets} (Exhibit E).</li>
+    <li>Joint assets: ${TotalJointAssets} (Exhibit F).</li>
+    <li>{Community Spouse Distinction} resides at {NursingFacility}.</li>
+    <li>Applicant must contribute income (less $160 allowance) toward care.</li>
+    <li>Without this income, I cannot meet necessary living expenses.</li>
+    <li>I request allocation of income as spousal support.</li>
+    <li>Care needs are currently being met at the facility.</li>
+</ol>
+
+<p class="mt-20">
+    I certify under penalties of perjury that the foregoing is true and correct.
+</p>
+
+<div class="mt-40">
+    ___________________________<br>
+    {Community Spouse Name}, Affiant
+</div>
+
+<!-- NOTARY -->
+<div class="mt-40">
+    <p><strong>STATE OF FLORIDA</strong></p>
+    <p><strong>COUNTY OF {County}</strong></p>
+
+    <p>
+        Sworn to or affirmed before me on this ____ day of ____________, 2024 by 
+        {Community Spouse Name}, who is ☐ personally known or ☐ produced identification.
+    </p>
+
+    <div class="mt-20">
+        ___________________________<br>
+        Notary Public
+    </div>
+</div>
+
+<!-- EXHIBIT A -->
+<div class="page-break"></div>
+<h3 class="center">EXHIBIT A</h3>
+
+{ApplicantIncomeTable}
+
+<!-- EXHIBIT B -->
+<div class="page-break"></div>
+<h3 class="center">EXHIBIT B</h3>
+
+{SpouseIncomeTable}
+
+<!-- EXHIBIT C -->
+<div class="page-break"></div>
+<h3 class="center">EXHIBIT C</h3>
+
+{MonthlyExpensesTable}
+
+<!-- EXHIBIT D -->
+<div class="page-break"></div>
+<h3 class="center">EXHIBIT D</h3>
+
+{SpouseAssetsTable}
+
+<!-- EXHIBIT E -->
+<div class="page-break"></div>
+<h3 class="center">EXHIBIT E</h3>
+
+{ApplicantAssetsTable}
+
+<!-- EXHIBIT F -->
+<div class="page-break"></div>
+<h3 class="center">EXHIBIT F</h3>
+
+{JointAssetsTable}
+
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Letter to Trustee</title>
+    <style>
+        @page {
+            margin: 90px 60px 60px 60px;
+        }
+        body {
+            font-family: Times, serif;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+        .right { text-align: right; }
+        .center { text-align: center; }
+        .mt-20 { margin-top: 20px; }
+        .mt-30 { margin-top: 30px; }
+        .mt-40 { margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+    <!-- LETTERHEAD -->
+    <table style="width: 100%;">
+        <tr>
+            <td>
+                <strong>{Attorney Name}</strong>
+            </td>
+            <td class="right">
+                Office: {attorney_address}<br>
+                {attorney_address} , {attorney_state}<br>
+                {attorney_url}
+            </td>
+        </tr>
+    </table>
+
+    <!-- DATE -->
+    <p class="center mt-20">{date}</p>
+
+    <!-- RECIPIENT -->
+    <p class="mt-30">
+       {Durable Power of Attorney}<br>
+       {Address of Authorized Person}
+    </p>
+
+    <!-- SUBJECT -->
+    <p class="mt-20">
+        <strong>Re:</strong> The {Applicant Name} Qualified Income Trust (the "Trust")
+    </p>
+
+    <!-- GREETING -->
+    <p class="mt-20">
+        Dear {Durable Power of Attorney}:
+    </p>
+
+    <!-- BODY -->
+    <p>
+        Enclosed are copies of (1) the trust agreement which creates the Trust, and (2) a document entitled Memorandum Regarding Funding and Administration of Your Trust Agreement (the "Memorandum").
+    </p>
+
+    <p>
+        We are writing this letter to you to be sure you understand that you have duties and responsibilities while serving as trustee of the Trust. Importantly, we do not represent you in your individual capacity or in your capacity as trustee of the Trust. You may want to seek the guidance and counsel of an attorney of your own choosing to further clarify your duties and responsibilities as trustee.
+    </p>
+
+    <p>
+        As trustee of the Trust, you will be acting as manager of the Trust. You will handle all management decisions regarding the Trust assets, and you must maintain accurate records of the Trust's activities. Most, if not all, of the actions you will be required to take as trustee are discussed in the attached Memorandum. You should be sure to read this document carefully. Of course, you should also read the trust agreement which creates the Trust so that you are familiar with all aspects of the Trust, including your responsibilities regarding the investment and distribution of Trust properties.
+    </p>
+
+    <p>
+        You must always keep Trust assets separate from your own personal assets. Trust assets must be held in the name of the Trust and under the appropriate employer identification number (which is further discussed in the Memorandum). You should never hold Trust assets in your own name or in an account with your social security number.
+        </strong>
+    </p>
+
+    <!-- SIGNATURE -->
+    <div class="mt-40">
+        Sincerely,<br><br>
+
+        ___________________________<br>
+       {attorney_company}
+    </div>
+
+</body>
+</html>

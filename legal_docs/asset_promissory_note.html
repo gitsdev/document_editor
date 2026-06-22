@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Asset Promissory Note</title>
+    <style>
+        @page {
+            margin: 90px 60px 60px 60px;
+        }
+        body {
+            font-family: Times, serif;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .center {
+            text-align: center;
+        }
+        .right {
+            text-align: right;
+        }
+        .mt-20 {
+            margin-top: 20px;
+        }
+        .mt-40 {
+            margin-top: 40px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        table td {
+            vertical-align: top;
+        }
+        .indent{
+            text-indent: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2 class="center"><u>ASSET PROMISSORY NOTE</u></h2>
+
+    <table class="mt-20">
+        <tr>
+            <td>
+                <strong>${AmountOfNote}</strong>
+            </td>
+            <td class="right">______________________, Florida
+            </td>
+        </tr>
+        <tr>
+            <td></td>
+            <td class="right">
+                <span style="font-size:12px; padding-right: 15%;">City</span>
+            </td>
+        </tr>
+    </table>
+
+    <table class="mt-20">
+        <tr>
+            <td>&nbsp;</td>
+            <td class="right">
+                ______ a.m./p.m. on {Month} ______, {Year}
+            </td>
+        </tr>
+    </table>
+
+    <p class="mt-20 indent">
+        ON OR BEFORE, <strong>{One Year from Date Established}</strong>, for value received
+        <strong>{Promisor}</strong> promises to pay to the order of
+        <strong>{Applicant Name}</strong>,
+        <strong>{AmountOfNote_words}</strong> (<strong>${AmountOfNote}</strong>),
+        with interest thereon at the rate of 5.00 percent, per annum,
+        from the date of this note until fully paid. The maker and endorser of
+        this note further agrees to waive demand, notice of non-payment and
+        protest; and in case suit shall be brought for the collection of this
+        note, or this note has to be collected upon demand of an attorney, to
+        pay reasonable attorney's fees for making such collection.
+    </p>
+
+    <div class="mt-40">
+        <table>
+            <tr>
+                <td>
+                    ___________________________<br>
+                    {Promisor}<br>
+                    Address:<br>
+                    ______________________
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="mt-40">
+        <table>
+            <tr>
+                <td>
+                    ___________________________<br>
+                    {Durable Power of Attorney}, as Agent for {Applicant Name}<br>
+                    Address:<br>
+                    ______________________
+                </td>
+            </tr>
+        </table>
+    </div>
+
+</body>
+</html>
